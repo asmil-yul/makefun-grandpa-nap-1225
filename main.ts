@@ -47,4 +47,4 @@ if (picture.length > 1048576) {
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outputDir, { recursive: true });
 copyFileSync(picturePath, join(outputDir, "entry.png"));
-console.log(`grandpa still napping, candles lit: ${width}x${height} PNG, ${picture.length} bytes`);
+console.log(`grandpa still napping through the surprise, candles lit: ${width}x${height} PNG, ${picture.length} bytes`);
